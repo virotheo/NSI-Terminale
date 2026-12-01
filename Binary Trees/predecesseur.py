@@ -1,6 +1,6 @@
 def predecesseur(self, noeud):
     if not Arbre(noeud).sag().est_vide():
-        return Arbre(noeud).sag.rech_maximum()
+        return Arbre(noeud).sag().rech_maximum()
     else:
         x = noeud 
         z = x.parent
