@@ -1,6 +1,6 @@
 def successeur(self, noeud):
     if not Arbre(noeud).sad().est_vide():
-        return Arbre(noeud).sad.rech_minimum()
+        return Arbre(noeud).sad().rech_minimum()
     else:
         x = noeud 
         z = x.parent
