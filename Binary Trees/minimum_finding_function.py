@@ -1,4 +1,4 @@
-def find_minimum(tree):
+def rech_minimum(tree):
     #tree is not empty
     x = tree.root
     while x.left != None:
