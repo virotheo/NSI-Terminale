@@ -1,0 +1,10 @@
+ord = Ordonnanceur()
+ord.ajouter_nouveau_processus(p1)
+ord.tourniquet()
+ord.ajouter_nouveau_processus(p3)
+ord.tourniquet()
+ord.ajouter_nouveau_processus(p2)
+ord.tourniquet()
+ord.ajouter_nouveau_processus(p4)
+while not ord.file_est_vide():
+    ord.tourniquet()
